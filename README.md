@@ -9,8 +9,9 @@ O sistema simula o funcionamento de uma biblioteca, nele tem três informações
 
 ## 🗂️ Estrutura de Pastas
 O projeto está organizado da seguinte forma:
-* '/SQL': Contém o arquivo 'biblioteca.sql' com todos os comandos de criação da estrutura e dos dados de teste
-* '/DB': Contém o arquivo binário local 'biblioteca.db' gerado pelo SQLite
+* **'biblioteca.sql'**: Descrição detalhada da estrutura do banco de dados, contendo todos os comandos que usei para criação de tabelas, chaves e relacionamentos 
+* **'consultas.sql'**: Consultas práticas que desenvolvi e executei para analisar, filtrar e manipular os dados inseridos 
+* **'biblioteca.db'**: Arquivo binário local do banco de dados que criei
 
 ## 🚀 Tecnologias ultilizadas
 * **SQLite**
